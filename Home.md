@@ -99,19 +99,42 @@ Acknowledgement
 
 Authentication
 
-
+![image](https://github.com/RagulKrishnan21/Wi-Fi-traffic-/assets/140303514/07b2e09c-4c4c-410e-908d-9d16414d8369)
 
 Request Identity
 
+![image](https://github.com/RagulKrishnan21/Wi-Fi-traffic-/assets/140303514/628d7ce8-4522-4b84-b52e-bd96a35d203a)
 
 Response Identity
 
+![image](https://github.com/RagulKrishnan21/Wi-Fi-traffic-/assets/140303514/b246fb50-056f-4917-84bd-46f052238ae3)
+
+4 Way handshake
+
+![image](https://github.com/RagulKrishnan21/Wi-Fi-traffic-/assets/140303514/b75d3ee7-20b6-446d-83fd-7a850d26678d)
+
+Start
+
+![image](https://github.com/RagulKrishnan21/Wi-Fi-traffic-/assets/140303514/acf7ab80-fb18-44bb-9551-07a6b89c0981)
+
+f. Mark your observations on the difference between wpa2 personal and wpa2 enterprise on the protocol level using the traffic captured.
+
+The main difference between WPA2-Personal and WPA2-Enterprise is the credentials that are used.
+
+WPA2-Personal
+
+![image](https://github.com/RagulKrishnan21/Wi-Fi-traffic-/assets/140303514/b8596cef-1dca-403c-8816-b85212680f60)
 
 
+WPA2-Enterprise
+
+![image](https://github.com/RagulKrishnan21/Wi-Fi-traffic-/assets/140303514/ab2de32e-78fd-42ef-a060-3b1a741a0be9)
 
 
 
 ***
+
+
 
 **2.Analyse the given parameters for each of the traffic files captured.**
 
@@ -139,3 +162,11 @@ g. Add your further observations on the traffic that can lead to a leak of sensi
 ***
 
 **3.Performwardriving using Wigile (Mobile application)and record your observations on various technical and sensitivedetails related to Wi-Fiwhich are available public.**
+
+We are able to see the latitude and longitude location of the Access Point.
+
+We are also able to see the Channel in which the Access Point is broadcasting the beacons.
+
+We are able to see the AuthMode and MAC address of the Access Point.
+
+The KML file was imported to Google Earth and the location of the different access points were seen in the map.
