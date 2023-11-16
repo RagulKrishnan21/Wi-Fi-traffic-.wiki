@@ -131,37 +131,9 @@ WPA2-Enterprise
 ![image](https://github.com/RagulKrishnan21/Wi-Fi-traffic-/assets/140303514/ab2de32e-78fd-42ef-a060-3b1a741a0be9)
 
 
-
-***
-
-
-
-**2.Analyse the given parameters for each of the traffic files captured.**
-
-a. Analyse the Wi-Fi header parameters for each of the traffic files captured.
-
-
-b. Capture the 4-way handshake of wpa2 and analyze the various keys transmitted during the process.
- 
-
-c. After capturing the traffic as an outsider, with the available information, try to identify the Wi-Fi header details.
-
-
-d. Analyse the difference between key exchanges in wpa2 and wpa3.
-
-
-e. Capture other devices' traffic in open Wi-Fi and try to find its risks.
- 
-
-f. Mark your observations on the difference between wpa2 personal and wpa2 enterprise on the protocol level using the traffic captured.
-
- 
-g. Add your further observations on the traffic that can lead to a leak of sensitive information from this captured traffic.
-
-
-***
-
 **3.Performwardriving using Wigile (Mobile application)and record your observations on various technical and sensitivedetails related to Wi-Fiwhich are available public.**
+
+![WhatsApp Image 2023-11-16 at 21 07 03_454844de](https://github.com/RagulKrishnan21/Wi-Fi-traffic-/assets/140303514/74946228-d3c3-4f03-890a-9f2155010562)
 
 We are able to see the latitude and longitude location of the Access Point.
 
